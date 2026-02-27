@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}{% endblock %}</title>
-    <link rel="stylesheet" href="{% static './css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
 <header class="header">
     <div class="primary-header">
@@ -19,13 +19,13 @@
             </nav>
             <nav>
                 <a href="#">
-                    <img src="{% static './img/threads.svg' %}" alt="threads">
+                    <img src="{% static 'img/threads.svg' %}" alt="threads">
                 </a>
                 <a href="#">
-                    <img src="{% static './img/telegram.svg' %}" alt="telegram">
+                    <img src="{% static 'img/telegram.svg' %}" alt="telegram">
                 </a>
                 <a href="#">
-                    <img src="{% static './img/instagram.svg' %}"  alt="instagram">
+                    <img src="{% static 'img/instagram.svg' %}"  alt="instagram">
                 </a>
             </nav>
         </div>
@@ -34,13 +34,13 @@
         <div class="secondary-header">
             <div class="container-fluid">
                 <a href="{% url 'admin:index' %}">
-                    <img src="{% static './img/user.svg' %}" alt="user">
+                    <img src="{% static 'img/user.svg' %}" alt="user">
                     <span>Login</span>
                     <a href="{% url 'home_page' %}" class="logo">
-                        <img src="{% static './img/logo.svg' %}" alt="logo">
+                        <img src="{% static 'img/logo.svg' %}" alt="logo">
                     </a>
                     <a href="#">
-                        <img src="{% static './img/phone.svg' %}" alt="phone">
+                        <img src="{% static 'img/phone.svg' %}" alt="phone">
                         <span>+7 777 123 45 67</span>
                     </a>
                 </a>
@@ -58,7 +58,7 @@
                     {% endfor %}
                 </nav>
                 <a href="{% url 'search_page' %}">
-                    <img src="{% static './img/search.svg' %}" alt="search">
+                    <img src="{% static 'img/search.svg' %}" alt="search">
                     <span>Search</span>
                 </a>
             </div>
@@ -73,7 +73,7 @@
 
 <footer class="footer">
     <div class="container">
-        <a href="#"><img src="{% static './img/logo.svg' %}" alt="footer-logo"></a>
+        <a href="#"><img src="{% static 'img/logo.svg' %}" alt="footer-logo"></a>
         <p>&copy; TOO Qaznews 2026, All rights reserved</p>
     </div>
 </footer>
